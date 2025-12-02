@@ -1,0 +1,31 @@
+
+.topnav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #222;
+    color: white;
+    padding: 15px;
+    z-index: 1000;
+}
+
+
+.content {
+    margin-top: 80px;
+    padding: 20px;
+}
+
+
+.backBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+
+.content p {
+    position: sticky;
+    top: 80px; 
+}

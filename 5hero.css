@@ -1,0 +1,11 @@
+.hero {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://picsum.photos/1200/500");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px 20px;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+}

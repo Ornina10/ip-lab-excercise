@@ -1,0 +1,16 @@
+body{
+    background-color: grey;
+}
+a:nth-child(1){
+    font-size: large;
+}
+nav>a{
+    color:black;
+    border:1px solid black;
+}
+nav a:hover{
+    color:white
+}
+nav a:active{
+    background: blue;
+}

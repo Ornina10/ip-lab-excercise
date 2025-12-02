@@ -1,0 +1,15 @@
+.dashboard {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "aside main"
+        "footer footer";
+    grid-template-columns: 200px 1fr;
+    height: 300px;
+    border: 1px solid #ccc;
+}
+
+header { grid-area: header; background: #444; color: white; padding: 10px; }
+aside  { grid-area: aside; background: #ddd; padding: 10px; }
+main   { grid-area: main; background: #f8f8f8; padding: 10px; }
+footer { grid-area: footer; background: #444; color: white; padding: 10px; }

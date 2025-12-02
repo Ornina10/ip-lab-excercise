@@ -1,0 +1,30 @@
+.profilecard{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+}
+
+.firstcard{
+    margin: 20px;
+    padding: 20px;
+    border:1px solid;
+    border-radius: 5px;
+    box-sizing: border-box;
+    
+}
+.secondcard{
+    margin:20px ;
+    padding: 20px;
+    border:1px solid rgb(177, 136, 136);
+    border-radius: 5px;
+    box-sizing: border-box;
+
+}
+.thirdcard{
+    margin:20px ;
+    padding: 20px;
+    border:1px solid rgb(192, 56, 149);
+    border-radius: 5px;
+    box-sizing: border-box;
+
+}

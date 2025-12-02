@@ -1,0 +1,22 @@
+.sidebar {
+    width: 30%;
+    float: left;
+    background: #ddd;
+    padding: 10px;
+}
+
+.main {
+    width: 70%;
+    float: right;
+    background: #f7f7f7;
+    padding: 10px;
+}
+
+/* make footer go below the floats */
+footer {
+    clear: both;
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
